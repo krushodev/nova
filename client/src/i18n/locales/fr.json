@@ -1,0 +1,123 @@
+{
+  "common": {
+    "appName": "Nova",
+    "tagline": "Plateforme de Trading Professionnelle",
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "back": "Retour",
+    "close": "Fermer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "search": "Rechercher",
+    "noResults": "Aucun résultat trouvé",
+    "poweredBy": "Propulsé par Nova Engine"
+  },
+  "auth": {
+    "signIn": "Se Connecter",
+    "signUp": "S'inscrire",
+    "createAccount": "Créer un Compte",
+    "logIn": "Connexion",
+    "logOut": "Déconnexion",
+    "signInRegister": "Se Connecter / S'inscrire",
+    "welcomeBack": "Content de vous revoir ! Connectez-vous à votre compte.",
+    "joinNova": "Rejoignez Nova et commencez à trader professionnellement.",
+    "fullName": "Nom Complet",
+    "emailAddress": "Adresse Email",
+    "password": "Mot de Passe",
+    "namePlaceholder": "Jean Dupont",
+    "emailPlaceholder": "utilisateur@nova.com",
+    "passwordPlaceholder": "••••••••",
+    "pleaseWait": "Veuillez patienter...",
+    "noAccount": "Vous n'avez pas de compte ?",
+    "hasAccount": "Vous avez déjà un compte ?",
+    "accountCreated": "Compte créé ! Veuillez vous connecter.",
+    "backToTrading": "Retour au Trading"
+  },
+  "login": {
+    "heroTitle": "Bon Retour sur Nova",
+    "heroDescription": "Accédez à votre tableau de bord de trading professionnel avec des graphiques en temps réel, des analyses avancées et une gestion de portefeuille simplifiée.",
+    "feature1Title": "Trading en Temps Réel",
+    "feature1Description": "Données de marché en direct avec mises à jour en millisecondes",
+    "feature2Title": "Sécurité Bancaire",
+    "feature2Description": "Vos données et actifs sont protégés par une sécurité de niveau entreprise",
+    "feature3Title": "Rejoignez des Milliers",
+    "feature3Description": "Les traders professionnels font confiance à Nova pour leurs opérations quotidiennes"
+  },
+  "trade": {
+    "globalMarket": "Marché Mondial",
+    "searchSymbol": "Rechercher un Symbole",
+    "toggleWatchlist": "Afficher/Masquer la Watchlist",
+    "marketOverview": "Aperçu du Marché",
+    "exchangeConverter": "Convertisseur de Devises",
+    "drawingTools": "Outils de Dessin",
+    "indicators": "Indicateurs",
+    "spot": "SPOT",
+    "high24h": "Plus Haut 24h",
+    "low24h": "Plus Bas 24h",
+    "volume": "Volume",
+    "open": "Ouverture",
+    "showDetails": "Afficher les Détails",
+    "hideDetails": "Masquer les Détails"
+  },
+  "sidebar": {
+    "watchlist": "Watchlist",
+    "closeSidebar": "Fermer le Panneau",
+    "emptyWatchlist": "Watchlist vide",
+    "emptyWatchlistDescription": "Connectez-vous pour synchroniser vos paires favorites entre appareils et recevoir des alertes en temps réel.",
+    "systemOperational": "Système Opérationnel",
+    "lastUpdate": "Dernière mise à jour"
+  },
+  "watchlist": {
+    "title": "Watchlist",
+    "noFavorites": "Pas encore de favoris",
+    "addInstruments": "Ajoutez des instruments à votre watchlist pour un accès rapide"
+  },
+  "exchange": {
+    "title": "Exchange",
+    "liveRates": "Taux en Direct",
+    "currencyConverter": "Convertisseur de Devises",
+    "converterDescription": "Conversion crypto et fiat en temps réel",
+    "whyNova": "Pourquoi Nova Exchange ?",
+    "realtime": "Temps Réel",
+    "coins": "100+ Cryptos",
+    "secure": "Sécurisé",
+    "popularPairs": "Paires Populaires",
+    "readyToTrade": "Prêt à Trader ?",
+    "startTrading": "Commencez à trader avec Nova",
+    "trade": "Trader",
+    "from": "DE",
+    "to": "VERS",
+    "amount": "Montant",
+    "convertedAmount": "Montant converti",
+    "convert": "Convertir",
+    "loadingRates": "Chargement des taux..."
+  },
+  "search": {
+    "placeholder": "Rechercher un symbole (ex. BTC, ETH, SOL)...",
+    "searching": "Recherche...",
+    "noResults": "Aucun résultat trouvé.",
+    "popularSearches": "Recherches Populaires",
+    "proTip": "Astuce : Appuyez sur 'Ctrl + K' pour ouvrir"
+  },
+  "market": {
+    "overview": "Aperçu du Marché",
+    "instruments": "instruments",
+    "allInstruments": "Tous les Instruments",
+    "mostViewed": "Les Plus Vus",
+    "forexStocks": "Forex et Actions",
+    "searchPlaceholder": "Rechercher des instruments...",
+    "all": "TOUS",
+    "loadingInstruments": "Chargement des instruments...",
+    "noInstrumentsFound": "Aucun instrument trouvé correspondant à votre recherche.",
+    "noInstrumentsAvailable": "Aucun instrument disponible.",
+    "allInstrumentsFooter": "Cliquez sur n'importe quel instrument pour commencer à trader • Filtrez par catégorie ou recherchez",
+    "mostViewedFooter": "Instruments les plus vus par popularité et volume • Cliquez pour trader",
+    "forexStocksFooter": "Marchés traditionnels : Forex et Actions • Cliquez pour trader"
+  },
+  "shortcuts": {
+    "ctrlK": "⌘K",
+    "ctrlB": "Ctrl + B",
+    "ctrlM": "Ctrl + M"
+  }
+}

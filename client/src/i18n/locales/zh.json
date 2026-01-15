@@ -1,0 +1,123 @@
+{
+  "common": {
+    "appName": "Nova",
+    "tagline": "专业交易平台",
+    "loading": "加载中...",
+    "error": "出错了",
+    "back": "返回",
+    "close": "关闭",
+    "save": "保存",
+    "cancel": "取消",
+    "confirm": "确认",
+    "search": "搜索",
+    "noResults": "未找到结果",
+    "poweredBy": "由 Nova Engine 提供支持"
+  },
+  "auth": {
+    "signIn": "登录",
+    "signUp": "注册",
+    "createAccount": "创建账户",
+    "logIn": "登录",
+    "logOut": "退出",
+    "signInRegister": "登录 / 注册",
+    "welcomeBack": "欢迎回来！请登录您的账户。",
+    "joinNova": "加入 Nova，开始专业交易。",
+    "fullName": "全名",
+    "emailAddress": "电子邮箱",
+    "password": "密码",
+    "namePlaceholder": "张三",
+    "emailPlaceholder": "user@nova.com",
+    "passwordPlaceholder": "••••••••",
+    "pleaseWait": "请稍候...",
+    "noAccount": "没有账户？",
+    "hasAccount": "已有账户？",
+    "accountCreated": "账户已创建！请登录。",
+    "backToTrading": "返回交易"
+  },
+  "login": {
+    "heroTitle": "欢迎回到 Nova",
+    "heroDescription": "访问您的专业交易面板，包含实时图表、高级分析和无缝投资组合管理。",
+    "feature1Title": "实时交易",
+    "feature1Description": "毫秒级更新的实时市场数据",
+    "feature2Title": "银行级安全",
+    "feature2Description": "您的数据和资产受到行业领先的安全保护",
+    "feature3Title": "加入数千人",
+    "feature3Description": "专业交易者信任 Nova 进行日常操作"
+  },
+  "trade": {
+    "globalMarket": "全球市场",
+    "searchSymbol": "搜索交易对",
+    "toggleWatchlist": "显示/隐藏关注列表",
+    "marketOverview": "市场概览",
+    "exchangeConverter": "货币转换器",
+    "drawingTools": "绘图工具",
+    "indicators": "指标",
+    "spot": "现货",
+    "high24h": "24小时最高",
+    "low24h": "24小时最低",
+    "volume": "成交量",
+    "open": "开盘价",
+    "showDetails": "显示详情",
+    "hideDetails": "隐藏详情"
+  },
+  "sidebar": {
+    "watchlist": "关注列表",
+    "closeSidebar": "关闭面板",
+    "emptyWatchlist": "关注列表为空",
+    "emptyWatchlistDescription": "登录以在设备间同步您喜爱的交易对并接收实时提醒。",
+    "systemOperational": "系统正常运行",
+    "lastUpdate": "最后更新"
+  },
+  "watchlist": {
+    "title": "关注列表",
+    "noFavorites": "暂无收藏",
+    "addInstruments": "添加交易品种到关注列表以便快速访问"
+  },
+  "exchange": {
+    "title": "兑换",
+    "liveRates": "实时汇率",
+    "currencyConverter": "货币转换器",
+    "converterDescription": "实时加密货币和法币转换",
+    "whyNova": "为什么选择 Nova Exchange？",
+    "realtime": "实时",
+    "coins": "100+ 币种",
+    "secure": "安全",
+    "popularPairs": "热门交易对",
+    "readyToTrade": "准备好交易了吗？",
+    "startTrading": "开始使用 Nova 交易",
+    "trade": "交易",
+    "from": "从",
+    "to": "到",
+    "amount": "金额",
+    "convertedAmount": "转换金额",
+    "convert": "转换",
+    "loadingRates": "加载汇率中..."
+  },
+  "search": {
+    "placeholder": "搜索交易对（如 BTC、ETH、SOL）...",
+    "searching": "搜索中...",
+    "noResults": "未找到结果。",
+    "popularSearches": "热门搜索",
+    "proTip": "提示：按 'Ctrl + K' 打开"
+  },
+  "market": {
+    "overview": "市场概览",
+    "instruments": "品种",
+    "allInstruments": "所有品种",
+    "mostViewed": "最多浏览",
+    "forexStocks": "外汇和股票",
+    "searchPlaceholder": "搜索品种...",
+    "all": "全部",
+    "loadingInstruments": "加载品种中...",
+    "noInstrumentsFound": "未找到匹配的品种。",
+    "noInstrumentsAvailable": "没有可用的品种。",
+    "allInstrumentsFooter": "点击任意品种开始交易 • 按类别筛选或搜索",
+    "mostViewedFooter": "按人气和成交量排名的最热门品种 • 点击开始交易",
+    "forexStocksFooter": "传统市场：外汇和股票 • 点击开始交易"
+  },
+  "shortcuts": {
+    "ctrlK": "⌘K",
+    "ctrlB": "Ctrl + B",
+    "ctrlM": "Ctrl + M"
+  }
+}

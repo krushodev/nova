@@ -1,0 +1,123 @@
+{
+  "common": {
+    "appName": "Nova",
+    "tagline": "전문 트레이딩 플랫폼",
+    "loading": "로딩 중...",
+    "error": "오류가 발생했습니다",
+    "back": "뒤로",
+    "close": "닫기",
+    "save": "저장",
+    "cancel": "취소",
+    "confirm": "확인",
+    "search": "검색",
+    "noResults": "결과를 찾을 수 없습니다",
+    "poweredBy": "Nova Engine 제공"
+  },
+  "auth": {
+    "signIn": "로그인",
+    "signUp": "회원가입",
+    "createAccount": "계정 만들기",
+    "logIn": "로그인",
+    "logOut": "로그아웃",
+    "signInRegister": "로그인 / 회원가입",
+    "welcomeBack": "다시 오신 것을 환영합니다! 계정에 로그인하세요.",
+    "joinNova": "Nova에 가입하고 전문적인 트레이딩을 시작하세요.",
+    "fullName": "이름",
+    "emailAddress": "이메일 주소",
+    "password": "비밀번호",
+    "namePlaceholder": "홍길동",
+    "emailPlaceholder": "user@nova.com",
+    "passwordPlaceholder": "••••••••",
+    "pleaseWait": "잠시 기다려 주세요...",
+    "noAccount": "계정이 없으신가요?",
+    "hasAccount": "이미 계정이 있으신가요?",
+    "accountCreated": "계정이 생성되었습니다! 로그인해 주세요.",
+    "backToTrading": "트레이딩으로 돌아가기"
+  },
+  "login": {
+    "heroTitle": "Nova에 다시 오신 것을 환영합니다",
+    "heroDescription": "실시간 차트, 고급 분석 및 원활한 포트폴리오 관리를 갖춘 전문 트레이딩 대시보드에 접속하세요.",
+    "feature1Title": "실시간 트레이딩",
+    "feature1Description": "밀리초 단위로 업데이트되는 실시간 시장 데이터",
+    "feature2Title": "은행급 보안",
+    "feature2Description": "업계 최고의 보안으로 데이터와 자산을 보호",
+    "feature3Title": "수천 명과 함께하세요",
+    "feature3Description": "전문 트레이더들이 일상적인 거래에 Nova를 신뢰합니다"
+  },
+  "trade": {
+    "globalMarket": "글로벌 마켓",
+    "searchSymbol": "심볼 검색",
+    "toggleWatchlist": "관심목록 표시/숨기기",
+    "marketOverview": "마켓 개요",
+    "exchangeConverter": "통화 변환기",
+    "drawingTools": "그리기 도구",
+    "indicators": "지표",
+    "spot": "SPOT",
+    "high24h": "24시간 최고가",
+    "low24h": "24시간 최저가",
+    "volume": "거래량",
+    "open": "시가",
+    "showDetails": "상세 보기",
+    "hideDetails": "상세 숨기기"
+  },
+  "sidebar": {
+    "watchlist": "관심목록",
+    "closeSidebar": "패널 닫기",
+    "emptyWatchlist": "관심목록이 비어 있습니다",
+    "emptyWatchlistDescription": "로그인하여 좋아하는 페어를 기기 간에 동기화하고 실시간 알림을 받으세요.",
+    "systemOperational": "시스템 정상 작동",
+    "lastUpdate": "마지막 업데이트"
+  },
+  "watchlist": {
+    "title": "관심목록",
+    "noFavorites": "아직 즐겨찾기가 없습니다",
+    "addInstruments": "빠른 접근을 위해 관심목록에 종목을 추가하세요"
+  },
+  "exchange": {
+    "title": "Exchange",
+    "liveRates": "실시간 환율",
+    "currencyConverter": "통화 변환기",
+    "converterDescription": "실시간 암호화폐 및 법정화폐 변환",
+    "whyNova": "왜 Nova Exchange인가요?",
+    "realtime": "실시간",
+    "coins": "100개 이상 코인",
+    "secure": "안전",
+    "popularPairs": "인기 페어",
+    "readyToTrade": "트레이딩할 준비가 되셨나요?",
+    "startTrading": "Nova로 트레이딩 시작",
+    "trade": "트레이딩",
+    "from": "보내는",
+    "to": "받는",
+    "amount": "금액",
+    "convertedAmount": "변환된 금액",
+    "convert": "변환",
+    "loadingRates": "환율 로딩 중..."
+  },
+  "search": {
+    "placeholder": "심볼 검색 (예: BTC, ETH, SOL)...",
+    "searching": "검색 중...",
+    "noResults": "결과를 찾을 수 없습니다.",
+    "popularSearches": "인기 검색",
+    "proTip": "팁: 'Ctrl + K'를 눌러 열기"
+  },
+  "market": {
+    "overview": "마켓 개요",
+    "instruments": "종목",
+    "allInstruments": "모든 종목",
+    "mostViewed": "인기 종목",
+    "forexStocks": "Forex 및 주식",
+    "searchPlaceholder": "종목 검색...",
+    "all": "전체",
+    "loadingInstruments": "종목 로딩 중...",
+    "noInstrumentsFound": "검색과 일치하는 종목을 찾을 수 없습니다.",
+    "noInstrumentsAvailable": "사용 가능한 종목이 없습니다.",
+    "allInstrumentsFooter": "종목을 클릭하여 트레이딩 시작 • 카테고리별 필터 또는 검색",
+    "mostViewedFooter": "인기와 거래량 기준 가장 많이 본 종목 • 클릭하여 트레이딩",
+    "forexStocksFooter": "전통 시장: Forex 및 주식 • 클릭하여 트레이딩"
+  },
+  "shortcuts": {
+    "ctrlK": "⌘K",
+    "ctrlB": "Ctrl + B",
+    "ctrlM": "Ctrl + M"
+  }
+}

@@ -1,0 +1,181 @@
+@import 'tailwindcss';
+
+@theme {
+  /* 1. Mapeo de variables de Shadcn/UI al tema de Tailwind */
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+
+  /* 2. Colores Custom de Trading (Nova) */
+  --color-up: #26a69a;
+  --color-down: #ef5350;
+
+  /* 3. Paleta de colores Vintage Grape */
+  --color-vintage-grape-50: #f1f0f5;
+  --color-vintage-grape-100: #e3e0eb;
+  --color-vintage-grape-200: #c7c1d7;
+  --color-vintage-grape-300: #aca2c3;
+  --color-vintage-grape-400: #9084ae;
+  --color-vintage-grape-500: #74659a;
+  --color-vintage-grape-600: #5d517b;
+  --color-vintage-grape-700: #463c5d;
+  --color-vintage-grape-800: #2e283e;
+  --color-vintage-grape-900: #17141f;
+  --color-vintage-grape-950: #100e16;
+
+  /* 4. Paleta de colores Thistle */
+  --color-thistle-50: #f3f0f5;
+  --color-thistle-100: #e7e0eb;
+  --color-thistle-200: #d0c2d6;
+  --color-thistle-300: #b8a3c2;
+  --color-thistle-400: #a085ad;
+  --color-thistle-500: #896699;
+  --color-thistle-600: #6d527a;
+  --color-thistle-700: #523d5c;
+  --color-thistle-800: #37293d;
+  --color-thistle-900: #1b141f;
+  --color-thistle-950: #130e15;
+
+  /* 5. Paleta de colores Pale Slate */
+  --color-pale-slate-50: #f0f0f5;
+  --color-pale-slate-100: #e2e1ea;
+  --color-pale-slate-200: #c5c3d5;
+  --color-pale-slate-300: #a8a5c0;
+  --color-pale-slate-400: #8b87ab;
+  --color-pale-slate-500: #6e6996;
+  --color-pale-slate-600: #585478;
+  --color-pale-slate-700: #423f5a;
+  --color-pale-slate-800: #2c2a3c;
+  --color-pale-slate-900: #16151e;
+  --color-pale-slate-950: #0f0f15;
+
+  /* 6. Paleta de colores Velvet Orchid */
+  --color-velvet-orchid-50: #f4edf7;
+  --color-velvet-orchid-100: #eadcef;
+  --color-velvet-orchid-200: #d5b8e0;
+  --color-velvet-orchid-300: #bf95d0;
+  --color-velvet-orchid-400: #aa71c1;
+  --color-velvet-orchid-500: #954eb1;
+  --color-velvet-orchid-600: #773e8e;
+  --color-velvet-orchid-700: #592f6a;
+  --color-velvet-orchid-800: #3c1f47;
+  --color-velvet-orchid-900: #1e1023;
+  --color-velvet-orchid-950: #150b19;
+
+  /* 7. Paleta de colores Indigo */
+  --color-indigo-50: #f5e9fc;
+  --color-indigo-100: #ebd3f8;
+  --color-indigo-200: #d7a7f1;
+  --color-indigo-300: #c37bea;
+  --color-indigo-400: #af4fe3;
+  --color-indigo-500: #9b22dd;
+  --color-indigo-600: #7c1cb0;
+  --color-indigo-700: #5d1584;
+  --color-indigo-800: #3e0e58;
+  --color-indigo-900: #1f072c;
+  --color-indigo-950: #16051f;
+
+  /* 8. Radios de borde */
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+}
+
+/* 9. Definición de Variables CSS - Tema Oscuro (Default) */
+:root {
+  --background: 250 15% 8%; /* Vintage Grape 900 */
+  --foreground: 250 15% 95%; /* Texto claro sobre fondo oscuro */
+
+  --card: 250 15% 10%; /* Vintage Grape 800 */
+  --card-foreground: 250 15% 95%;
+
+  --popover: 250 15% 10%;
+  --popover-foreground: 250 15% 95%;
+
+  --primary: 275 60% 65%; /* Velvet Orchid 500 */
+  --primary-foreground: 250 15% 98%;
+
+  --secondary: 250 15% 20%; /* Vintage Grape 700 */
+  --secondary-foreground: 250 15% 95%;
+
+  --muted: 250 15% 18%; /* Vintage Grape 700 */
+  --muted-foreground: 250 10% 65%;
+
+  --accent: 280 50% 60%; /* Indigo 500 */
+  --accent-foreground: 250 15% 98%;
+
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 250 15% 98%;
+
+  --border: 250 15% 20%; /* Vintage Grape 700 */
+  --input: 250 15% 20%;
+  --ring: 275 60% 65%; /* Velvet Orchid 500 */
+
+  --radius: 0.75rem;
+}
+
+/* 10. Tema Claro */
+.light {
+  --background: 250 15% 98%; /* Vintage Grape 50 */
+  --foreground: 250 15% 15%; /* Texto oscuro sobre fondo claro */
+
+  --card: 250 15% 95%; /* Vintage Grape 100 */
+  --card-foreground: 250 15% 15%;
+
+  --popover: 250 15% 95%;
+  --popover-foreground: 250 15% 15%;
+
+  --primary: 275 60% 45%; /* Velvet Orchid 600 */
+  --primary-foreground: 250 15% 98%;
+
+  --secondary: 250 15% 85%; /* Vintage Grape 200 */
+  --secondary-foreground: 250 15% 20%;
+
+  --muted: 250 15% 80%; /* Vintage Grape 200 */
+  --muted-foreground: 250 10% 45%;
+
+  --accent: 280 50% 50%; /* Indigo 600 */
+  --accent-foreground: 250 15% 98%;
+
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 250 15% 98%;
+
+  --border: 250 15% 75%; /* Vintage Grape 300 */
+  --input: 250 15% 75%;
+  --ring: 275 60% 45%; /* Velvet Orchid 600 */
+}
+
+/* Configuración Base */
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+    -webkit-font-smoothing: antialiased;
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "common": {
+    "appName": "Nova",
+    "tagline": "Professional Trading Platform",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "back": "Back",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "search": "Search",
+    "noResults": "No results found",
+    "poweredBy": "Powered by Nova Engine"
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "createAccount": "Create Account",
+    "logIn": "Log In",
+    "logOut": "Log Out",
+    "signInRegister": "Sign In / Register",
+    "welcomeBack": "Welcome back! Please sign in to your account.",
+    "joinNova": "Join Nova and start trading professionally.",
+    "fullName": "Full Name",
+    "emailAddress": "Email Address",
+    "password": "Password",
+    "namePlaceholder": "John Doe",
+    "emailPlaceholder": "user@nova.com",
+    "passwordPlaceholder": "••••••••",
+    "pleaseWait": "Please wait...",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "accountCreated": "Account created! Please login.",
+    "backToTrading": "Back to Trading",
+    "loginSuccess": "Welcome back!",
+    "signInWithGoogle": "Continue with Google",
+    "or": "Or",
+    "validation": {
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email",
+      "passwordRequired": "Password is required",
+      "passwordMin": "Password must be at least 6 characters",
+      "nameRequired": "Name is required",
+      "nameMin": "Name must be at least 2 characters"
+    }
+  },
+  "login": {
+    "heroTitle": "Welcome Back to Nova",
+    "heroDescription": "Access your professional trading dashboard with real-time charts, advanced analytics, and seamless portfolio management.",
+    "feature1Title": "Real-time Trading",
+    "feature1Description": "Live market data with millisecond updates",
+    "feature2Title": "Bank-level Security",
+    "feature2Description": "Your data and assets are protected with industry-leading security",
+    "feature3Title": "Join Thousands",
+    "feature3Description": "Professional traders trust Nova for their daily operations"
+  },
+  "trade": {
+    "globalMarket": "Global Market",
+    "searchSymbol": "Search Symbol",
+    "toggleWatchlist": "Toggle Watchlist",
+    "marketOverview": "Market Overview",
+    "exchangeConverter": "Exchange Converter",
+    "drawingTools": "Drawing Tools",
+    "indicators": "Indicators",
+    "spot": "SPOT",
+    "high24h": "24h High",
+    "low24h": "24h Low",
+    "volume": "Volume",
+    "open": "Open",
+    "showDetails": "Show Details",
+    "hideDetails": "Hide Details"
+  },
+  "sidebar": {
+    "watchlist": "Watchlist",
+    "closeSidebar": "Close Sidebar",
+    "emptyWatchlist": "Watchlist is empty",
+    "emptyWatchlistDescription": "Sign in to sync your favorite pairs across devices and get real-time alerts.",
+    "systemOperational": "System Operational",
+    "lastUpdate": "Last update"
+  },
+  "watchlist": {
+    "title": "Watchlist",
+    "noFavorites": "No favorites yet",
+    "addInstruments": "Add instruments to your watchlist for quick access"
+  },
+  "favorites": {
+    "add": "Add to favorites",
+    "remove": "Remove from favorites",
+    "added": "Added to favorites",
+    "removed": "Removed from favorites",
+    "loginRequired": "You must be logged in to add favorites",
+    "error": "Error updating favorites"
+  },
+  "exchange": {
+    "title": "Exchange",
+    "liveRates": "Live Rates",
+    "currencyConverter": "Currency Converter",
+    "converterDescription": "Real-time crypto & fiat conversion",
+    "whyNova": "Why Nova Exchange?",
+    "realtime": "Real-time",
+    "coins": "100+ Coins",
+    "secure": "Secure",
+    "popularPairs": "Popular Pairs",
+    "readyToTrade": "Ready to Trade?",
+    "startTrading": "Start trading with Nova",
+    "trade": "Trade",
+    "from": "FROM",
+    "to": "TO",
+    "amount": "Amount",
+    "convertedAmount": "Converted amount",
+    "convert": "Convert",
+    "loadingRates": "Loading rates..."
+  },
+  "search": {
+    "placeholder": "Search symbol (e.g. BTC, ETH, SOL)...",
+    "searching": "Searching...",
+    "noResults": "No results found.",
+    "popularSearches": "Popular Searches",
+    "proTip": "Pro Tip: Press 'Ctrl + K' to open"
+  },
+  "market": {
+    "overview": "Market Overview",
+    "instruments": "instruments",
+    "allInstruments": "All Instruments",
+    "mostViewed": "Most Viewed",
+    "forexStocks": "Forex & Stocks",
+    "searchPlaceholder": "Search instruments...",
+    "all": "ALL",
+    "loadingInstruments": "Loading instruments...",
+    "noInstrumentsFound": "No instruments found matching your search.",
+    "noInstrumentsAvailable": "No instruments available.",
+    "allInstrumentsFooter": "Click any instrument to start trading • Filter by category or search",
+    "mostViewedFooter": "Most viewed instruments by popularity and volume • Click any to start trading",
+    "forexStocksFooter": "Traditional markets: Forex and Stocks • Click any to start trading"
+  },
+  "shortcuts": {
+    "ctrlK": "⌘K",
+    "ctrlB": "Ctrl + B",
+    "ctrlM": "Ctrl + M"
+  }
+}

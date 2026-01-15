@@ -1,0 +1,142 @@
+{
+  "common": {
+    "appName": "Nova",
+    "tagline": "Plataforma de Trading Profesional",
+    "loading": "Cargando...",
+    "error": "Algo salió mal",
+    "back": "Volver",
+    "close": "Cerrar",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "search": "Buscar",
+    "noResults": "No se encontraron resultados",
+    "poweredBy": "Impulsado por Nova Engine"
+  },
+  "auth": {
+    "signIn": "Iniciar Sesión",
+    "signUp": "Registrarse",
+    "createAccount": "Crear Cuenta",
+    "logIn": "Entrar",
+    "logOut": "Cerrar Sesión",
+    "signInRegister": "Iniciar Sesión / Registrarse",
+    "welcomeBack": "¡Bienvenido de nuevo! Inicia sesión en tu cuenta.",
+    "joinNova": "Únete a Nova y comienza a operar profesionalmente.",
+    "fullName": "Nombre Completo",
+    "emailAddress": "Correo Electrónico",
+    "password": "Contraseña",
+    "namePlaceholder": "Juan Pérez",
+    "emailPlaceholder": "usuario@nova.com",
+    "passwordPlaceholder": "••••••••",
+    "pleaseWait": "Por favor espera...",
+    "noAccount": "¿No tienes una cuenta?",
+    "hasAccount": "¿Ya tienes una cuenta?",
+    "accountCreated": "¡Cuenta creada! Por favor inicia sesión.",
+    "backToTrading": "Volver al Trading",
+    "loginSuccess": "¡Bienvenido de nuevo!",
+    "signInWithGoogle": "Continuar con Google",
+    "or": "O",
+    "validation": {
+      "emailRequired": "Email es requerido",
+      "emailInvalid": "Email inválido",
+      "passwordRequired": "Contraseña es requerida",
+      "passwordMin": "La contraseña debe tener al menos 6 caracteres",
+      "nameRequired": "Nombre es requerido",
+      "nameMin": "El nombre debe tener al menos 2 caracteres"
+    }
+  },
+  "login": {
+    "heroTitle": "Bienvenido de Nuevo a Nova",
+    "heroDescription": "Accede a tu panel de trading profesional con gráficos en tiempo real, análisis avanzado y gestión de portafolio sin complicaciones.",
+    "feature1Title": "Trading en Tiempo Real",
+    "feature1Description": "Datos de mercado en vivo con actualizaciones en milisegundos",
+    "feature2Title": "Seguridad Bancaria",
+    "feature2Description": "Tus datos y activos están protegidos con seguridad de nivel empresarial",
+    "feature3Title": "Únete a Miles",
+    "feature3Description": "Traders profesionales confían en Nova para sus operaciones diarias"
+  },
+  "trade": {
+    "globalMarket": "Mercado Global",
+    "searchSymbol": "Buscar Símbolo",
+    "toggleWatchlist": "Mostrar/Ocultar Watchlist",
+    "marketOverview": "Resumen del Mercado",
+    "exchangeConverter": "Conversor de Divisas",
+    "drawingTools": "Herramientas de Dibujo",
+    "indicators": "Indicadores",
+    "spot": "SPOT",
+    "high24h": "Máximo 24h",
+    "low24h": "Mínimo 24h",
+    "volume": "Volumen",
+    "open": "Apertura",
+    "showDetails": "Mostrar Detalles",
+    "hideDetails": "Ocultar Detalles"
+  },
+  "sidebar": {
+    "watchlist": "Watchlist",
+    "closeSidebar": "Cerrar Panel",
+    "emptyWatchlist": "Watchlist vacía",
+    "emptyWatchlistDescription": "Inicia sesión para sincronizar tus pares favoritos entre dispositivos y recibir alertas en tiempo real.",
+    "systemOperational": "Sistema Operativo",
+    "lastUpdate": "Última actualización"
+  },
+  "watchlist": {
+    "title": "Watchlist",
+    "noFavorites": "Sin favoritos aún",
+    "addInstruments": "Añade instrumentos a tu watchlist para acceso rápido"
+  },
+  "favorites": {
+    "add": "Agregar a favoritos",
+    "remove": "Eliminar de favoritos",
+    "added": "Agregado a favoritos",
+    "removed": "Eliminado de favoritos",
+    "loginRequired": "Debes iniciar sesión para agregar favoritos",
+    "error": "Error al actualizar favoritos"
+  },
+  "exchange": {
+    "title": "Exchange",
+    "liveRates": "Tasas en Vivo",
+    "currencyConverter": "Conversor de Divisas",
+    "converterDescription": "Conversión cripto y fiat en tiempo real",
+    "whyNova": "¿Por qué Nova Exchange?",
+    "realtime": "Tiempo Real",
+    "coins": "100+ Monedas",
+    "secure": "Seguro",
+    "popularPairs": "Pares Populares",
+    "readyToTrade": "¿Listo para Operar?",
+    "startTrading": "Comienza a operar con Nova",
+    "trade": "Operar",
+    "from": "DESDE",
+    "to": "HACIA",
+    "amount": "Cantidad",
+    "convertedAmount": "Cantidad convertida",
+    "convert": "Convertir",
+    "loadingRates": "Cargando tasas..."
+  },
+  "search": {
+    "placeholder": "Buscar símbolo (ej. BTC, ETH, SOL)...",
+    "searching": "Buscando...",
+    "noResults": "No se encontraron resultados.",
+    "popularSearches": "Búsquedas Populares",
+    "proTip": "Consejo: Presiona 'Ctrl + K' para abrir"
+  },
+  "market": {
+    "overview": "Resumen del Mercado",
+    "instruments": "instrumentos",
+    "allInstruments": "Todos los Instrumentos",
+    "mostViewed": "Más Vistos",
+    "forexStocks": "Forex y Acciones",
+    "searchPlaceholder": "Buscar instrumentos...",
+    "all": "TODOS",
+    "loadingInstruments": "Cargando instrumentos...",
+    "noInstrumentsFound": "No se encontraron instrumentos con tu búsqueda.",
+    "noInstrumentsAvailable": "No hay instrumentos disponibles.",
+    "allInstrumentsFooter": "Haz clic en cualquier instrumento para empezar a operar • Filtra por categoría o busca",
+    "mostViewedFooter": "Instrumentos más vistos por popularidad y volumen • Haz clic para operar",
+    "forexStocksFooter": "Mercados tradicionales: Forex y Acciones • Haz clic para operar"
+  },
+  "shortcuts": {
+    "ctrlK": "⌘K",
+    "ctrlB": "Ctrl + B",
+    "ctrlM": "Ctrl + M"
+  }
+}

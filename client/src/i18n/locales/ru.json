@@ -1,0 +1,123 @@
+{
+  "common": {
+    "appName": "Nova",
+    "tagline": "Профессиональная Торговая Платформа",
+    "loading": "Загрузка...",
+    "error": "Что-то пошло не так",
+    "back": "Назад",
+    "close": "Закрыть",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "confirm": "Подтвердить",
+    "search": "Поиск",
+    "noResults": "Результаты не найдены",
+    "poweredBy": "Работает на Nova Engine"
+  },
+  "auth": {
+    "signIn": "Войти",
+    "signUp": "Регистрация",
+    "createAccount": "Создать Аккаунт",
+    "logIn": "Вход",
+    "logOut": "Выйти",
+    "signInRegister": "Войти / Регистрация",
+    "welcomeBack": "С возвращением! Войдите в свой аккаунт.",
+    "joinNova": "Присоединяйтесь к Nova и начните профессиональную торговлю.",
+    "fullName": "Полное Имя",
+    "emailAddress": "Электронная Почта",
+    "password": "Пароль",
+    "namePlaceholder": "Иван Иванов",
+    "emailPlaceholder": "user@nova.com",
+    "passwordPlaceholder": "••••••••",
+    "pleaseWait": "Пожалуйста, подождите...",
+    "noAccount": "Нет аккаунта?",
+    "hasAccount": "Уже есть аккаунт?",
+    "accountCreated": "Аккаунт создан! Пожалуйста, войдите.",
+    "backToTrading": "Вернуться к Торговле"
+  },
+  "login": {
+    "heroTitle": "Добро Пожаловать Обратно в Nova",
+    "heroDescription": "Получите доступ к вашей профессиональной торговой панели с графиками в реальном времени, расширенной аналитикой и простым управлением портфелем.",
+    "feature1Title": "Торговля в Реальном Времени",
+    "feature1Description": "Рыночные данные в реальном времени с обновлениями в миллисекундах",
+    "feature2Title": "Банковская Безопасность",
+    "feature2Description": "Ваши данные и активы защищены лучшей в отрасли безопасностью",
+    "feature3Title": "Присоединяйтесь к Тысячам",
+    "feature3Description": "Профессиональные трейдеры доверяют Nova для своих ежедневных операций"
+  },
+  "trade": {
+    "globalMarket": "Глобальный Рынок",
+    "searchSymbol": "Поиск Символа",
+    "toggleWatchlist": "Показать/Скрыть Watchlist",
+    "marketOverview": "Обзор Рынка",
+    "exchangeConverter": "Конвертер Валют",
+    "drawingTools": "Инструменты Рисования",
+    "indicators": "Индикаторы",
+    "spot": "SPOT",
+    "high24h": "Макс. 24ч",
+    "low24h": "Мин. 24ч",
+    "volume": "Объём",
+    "open": "Открытие",
+    "showDetails": "Показать Детали",
+    "hideDetails": "Скрыть Детали"
+  },
+  "sidebar": {
+    "watchlist": "Watchlist",
+    "closeSidebar": "Закрыть Панель",
+    "emptyWatchlist": "Watchlist пуст",
+    "emptyWatchlistDescription": "Войдите, чтобы синхронизировать любимые пары между устройствами и получать уведомления в реальном времени.",
+    "systemOperational": "Система Работает",
+    "lastUpdate": "Последнее обновление"
+  },
+  "watchlist": {
+    "title": "Watchlist",
+    "noFavorites": "Пока нет избранного",
+    "addInstruments": "Добавьте инструменты в ваш watchlist для быстрого доступа"
+  },
+  "exchange": {
+    "title": "Обмен",
+    "liveRates": "Курсы в Реальном Времени",
+    "currencyConverter": "Конвертер Валют",
+    "converterDescription": "Конвертация криптовалют и фиата в реальном времени",
+    "whyNova": "Почему Nova Exchange?",
+    "realtime": "Реальное Время",
+    "coins": "100+ Монет",
+    "secure": "Безопасно",
+    "popularPairs": "Популярные Пары",
+    "readyToTrade": "Готовы Торговать?",
+    "startTrading": "Начните торговать с Nova",
+    "trade": "Торговать",
+    "from": "ИЗ",
+    "to": "В",
+    "amount": "Сумма",
+    "convertedAmount": "Конвертированная сумма",
+    "convert": "Конвертировать",
+    "loadingRates": "Загрузка курсов..."
+  },
+  "search": {
+    "placeholder": "Поиск символа (напр. BTC, ETH, SOL)...",
+    "searching": "Поиск...",
+    "noResults": "Результаты не найдены.",
+    "popularSearches": "Популярные Поиски",
+    "proTip": "Совет: Нажмите 'Ctrl + K' для открытия"
+  },
+  "market": {
+    "overview": "Обзор Рынка",
+    "instruments": "инструментов",
+    "allInstruments": "Все Инструменты",
+    "mostViewed": "Самые Просматриваемые",
+    "forexStocks": "Forex и Акции",
+    "searchPlaceholder": "Поиск инструментов...",
+    "all": "ВСЕ",
+    "loadingInstruments": "Загрузка инструментов...",
+    "noInstrumentsFound": "Инструменты не найдены.",
+    "noInstrumentsAvailable": "Инструменты недоступны.",
+    "allInstrumentsFooter": "Нажмите на любой инструмент для начала торговли • Фильтруйте по категории или ищите",
+    "mostViewedFooter": "Самые просматриваемые инструменты по популярности и объёму • Нажмите для торговли",
+    "forexStocksFooter": "Традиционные рынки: Forex и Акции • Нажмите для торговли"
+  },
+  "shortcuts": {
+    "ctrlK": "⌘K",
+    "ctrlB": "Ctrl + B",
+    "ctrlM": "Ctrl + M"
+  }
+}

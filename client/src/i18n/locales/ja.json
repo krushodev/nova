@@ -1,0 +1,123 @@
+{
+  "common": {
+    "appName": "Nova",
+    "tagline": "プロフェッショナルトレーディングプラットフォーム",
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました",
+    "back": "戻る",
+    "close": "閉じる",
+    "save": "保存",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "search": "検索",
+    "noResults": "結果が見つかりません",
+    "poweredBy": "Nova Engineによって提供"
+  },
+  "auth": {
+    "signIn": "サインイン",
+    "signUp": "新規登録",
+    "createAccount": "アカウント作成",
+    "logIn": "ログイン",
+    "logOut": "ログアウト",
+    "signInRegister": "サインイン / 登録",
+    "welcomeBack": "おかえりなさい！アカウントにサインインしてください。",
+    "joinNova": "Novaに参加してプロフェッショナルなトレーディングを始めましょう。",
+    "fullName": "フルネーム",
+    "emailAddress": "メールアドレス",
+    "password": "パスワード",
+    "namePlaceholder": "山田太郎",
+    "emailPlaceholder": "user@nova.com",
+    "passwordPlaceholder": "••••••••",
+    "pleaseWait": "お待ちください...",
+    "noAccount": "アカウントをお持ちでないですか？",
+    "hasAccount": "すでにアカウントをお持ちですか？",
+    "accountCreated": "アカウントが作成されました！ログインしてください。",
+    "backToTrading": "トレーディングに戻る"
+  },
+  "login": {
+    "heroTitle": "Novaへようこそ",
+    "heroDescription": "リアルタイムチャート、高度な分析、シームレスなポートフォリオ管理を備えたプロフェッショナルなトレーディングダッシュボードにアクセスしてください。",
+    "feature1Title": "リアルタイムトレーディング",
+    "feature1Description": "ミリ秒単位で更新されるライブマーケットデータ",
+    "feature2Title": "銀行レベルのセキュリティ",
+    "feature2Description": "業界をリードするセキュリティでデータと資産を保護",
+    "feature3Title": "数千人に参加",
+    "feature3Description": "プロのトレーダーが日々の取引にNovaを信頼しています"
+  },
+  "trade": {
+    "globalMarket": "グローバルマーケット",
+    "searchSymbol": "シンボル検索",
+    "toggleWatchlist": "ウォッチリスト表示/非表示",
+    "marketOverview": "マーケット概要",
+    "exchangeConverter": "通貨コンバーター",
+    "drawingTools": "描画ツール",
+    "indicators": "インジケーター",
+    "spot": "SPOT",
+    "high24h": "24時間高値",
+    "low24h": "24時間安値",
+    "volume": "出来高",
+    "open": "始値",
+    "showDetails": "詳細を表示",
+    "hideDetails": "詳細を非表示"
+  },
+  "sidebar": {
+    "watchlist": "ウォッチリスト",
+    "closeSidebar": "パネルを閉じる",
+    "emptyWatchlist": "ウォッチリストは空です",
+    "emptyWatchlistDescription": "サインインしてお気に入りのペアをデバイス間で同期し、リアルタイムアラートを受け取りましょう。",
+    "systemOperational": "システム稼働中",
+    "lastUpdate": "最終更新"
+  },
+  "watchlist": {
+    "title": "ウォッチリスト",
+    "noFavorites": "お気に入りはまだありません",
+    "addInstruments": "クイックアクセスのためにウォッチリストに銘柄を追加してください"
+  },
+  "exchange": {
+    "title": "Exchange",
+    "liveRates": "リアルタイムレート",
+    "currencyConverter": "通貨コンバーター",
+    "converterDescription": "リアルタイム暗号通貨・法定通貨変換",
+    "whyNova": "なぜNova Exchange？",
+    "realtime": "リアルタイム",
+    "coins": "100以上のコイン",
+    "secure": "セキュア",
+    "popularPairs": "人気のペア",
+    "readyToTrade": "取引を始めますか？",
+    "startTrading": "Novaでトレーディングを始める",
+    "trade": "取引",
+    "from": "変換元",
+    "to": "変換先",
+    "amount": "金額",
+    "convertedAmount": "変換後の金額",
+    "convert": "変換",
+    "loadingRates": "レート読み込み中..."
+  },
+  "search": {
+    "placeholder": "シンボルを検索（例：BTC、ETH、SOL）...",
+    "searching": "検索中...",
+    "noResults": "結果が見つかりません。",
+    "popularSearches": "人気の検索",
+    "proTip": "ヒント：'Ctrl + K'で開く"
+  },
+  "market": {
+    "overview": "マーケット概要",
+    "instruments": "銘柄",
+    "allInstruments": "すべての銘柄",
+    "mostViewed": "人気銘柄",
+    "forexStocks": "Forex・株式",
+    "searchPlaceholder": "銘柄を検索...",
+    "all": "すべて",
+    "loadingInstruments": "銘柄を読み込み中...",
+    "noInstrumentsFound": "検索に一致する銘柄が見つかりません。",
+    "noInstrumentsAvailable": "利用可能な銘柄がありません。",
+    "allInstrumentsFooter": "任意の銘柄をクリックしてトレーディングを開始 • カテゴリでフィルタまたは検索",
+    "mostViewedFooter": "人気と出来高で最も見られている銘柄 • クリックでトレーディング",
+    "forexStocksFooter": "従来の市場：Forexと株式 • クリックでトレーディング"
+  },
+  "shortcuts": {
+    "ctrlK": "⌘K",
+    "ctrlB": "Ctrl + B",
+    "ctrlM": "Ctrl + M"
+  }
+}
